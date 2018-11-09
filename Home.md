@@ -29,6 +29,7 @@ Here are some good resources for learning, in different formats depending on how
 * [text/video/hands-on] https://mozilladevelopers.github.io/playground/css-grid
 * [hands-on] https://cssgridgarden.com/
 * [course] https://thecssworkshop.com/
+* https://css-grid.coffeecup.com/
 * [video/hands-on] https://scrimba.com/g/gflexbox
 * [course] https://flexbox.io/
 * [hands-on] https://flexboxfroggy.com/
